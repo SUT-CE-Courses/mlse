@@ -24,7 +24,7 @@ permalink: /homework/
       {% for item in coursework %}
         <li class="work-card" id="{{ item.slug }}" data-num="{{ item.tag | default: item.order }}">
           <span class="work-kind">{{ item.kind }}</span>
-          <h3 class="work-name">{{ item.title }}</h3>
+          <h3 class="work-name">{% if item.url %}<a href="{{ item.url | relative_url }}">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</h3>
           {% assign pe = plan.coursework | where: "slug", item.slug | first %}
           {% if item.topic %}<p class="work-topic">{{ item.topic }}</p>{% endif %}
           {% if pe.due %}<span class="work-status is-set">Due <time datetime="{{ pe.due }}">{% include jalali_date.html date=pe.due format="weekday_day_month" %}</time></span>{% else %}<span class="work-status">Topic and deadline to be announced</span>{% endif %}
