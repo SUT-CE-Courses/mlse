@@ -94,9 +94,11 @@ topics:
 coursework:
   - slug: "theory-1"
     release: "1405-09-01"
-    due: "1405-09-18"
+    due: "1405-09-25"
   - slug: "theory-2"
   - slug: "project-1"
+    release: "1405-09-17"
+    due: "1405-10-01"
   - slug: "project-2"
 exams:
   - slug: "midterm-exam"

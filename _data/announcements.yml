@@ -8,8 +8,12 @@
 #     content: "Sunday 6 Dey, 13:30 - 15:00." # optional text under the headline
 #     url: "/homework/"            # optional; makes the headline a link
 
+- date: "1405-09-17"
+  title: "Practical Homework 1 Released"
+  url: "https://quera.org/course/assignments/111718/problems"
+
 - date: "1405-09-04"
-  title: "Homework 1 Released"
+  title: "Theoretical Homework 1 Released"
   url: "https://quera.org/course/assignments/110826/problems"
 
 - date: "1405-09-03"

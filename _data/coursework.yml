@@ -10,7 +10,7 @@
 #     tag: "TH1"                        # large faded label behind the card
 #     topic: "Data pipelines and feature engineering"   # one line under the title
 
-- title: "Homework I"
+- title: "Theoretical Homework 1"
   order: 1
   kind: "Theory"
   slug: "theory-1"
@@ -25,12 +25,13 @@
   tag: "TH2"
   topic: ""
 
-- title: "Project I"
+- title: "Practical Homework 1"
   order: 3
   kind: "Practical"
   slug: "project-1"
   tag: "P1"
   topic: ""
+  url: "https://quera.org/course/assignments/111718/problems"
   
 - title: "Project II"
   order: 4
