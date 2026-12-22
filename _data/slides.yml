@@ -13,3 +13,14 @@
   title: "Database and Data Warehouse"
   file: "/assets/slides/03-Database_and_Data_Warehouse.pdf"
 
+- order: 4
+  title: "PU Learning"
+  file: "/assets/slides/04-PU_Learning.pdf"
+
+- order: 5
+  title: "Hyperparameter tuning and AutoML"
+  file: "/assets/slides/05-Hyperparameter_Tuning_and_AutoML.pdf"
+
+- order: 6
+  title: "Confident Learning"
+  file: "/assets/slides/06-Confident_Learning.pdf"
